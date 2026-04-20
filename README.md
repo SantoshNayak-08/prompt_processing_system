@@ -128,7 +128,7 @@ Providers often enforce strict quotas such as 60 calls per minute.  Because the 
 * **Cache persistence:** the in‑memory semantic cache provided here is a starting point.  For production use, consider a persistent vector store such as [Redis Vector Similarity](https://redis.io/docs/interact/search-and-query/indexing/vector-similarity/), [FAISS](https://github.com/facebookresearch/faiss), [Pinecone](https://www.pinecone.io/), or [Chroma](https://www.trychroma.com/) to allow the cache to survive process restarts and scale to millions of entries【87830182997466†L360-L379】.
 * **Monitoring:** watch your queue lengths, worker health and rate limiter metrics.  Celery provides built‑in metrics and can be integrated with tools like Prometheus and Grafana.  Alerts help you add or remove workers as needed.
 
-## Extending this project
+## Extending this project 
 
 This repository is a skeleton.  Feel free to extend it by:
 
